@@ -29,12 +29,12 @@ I'm a computer science undergraduate at [KAIST](https://www.kaist.ac.kr/en/). I 
 
 ### durante
 
-- Tracks `fork`, `vfork`, `posix_spawn`, and `exec` without double-counting inherited counters. Counts instructions at basic block entry and records bytes processed by `REP MOVS` and `REP STOS`, static latency bounds, and memory operand widths.
+- Tracks `fork`, `vfork`, `posix_spawn`, and `exec` without double-counting inherited counters. Counts instructions at basic block entry and records the byte counts requested by `REP MOVS` and `REP STOS`, static latency bounds, and memory operand widths.
 - Combines a patched DynamoRIO runtime with a Rust supervisor to virtualize `CPUID` and `XGETBV` for `x86-64-v1` and `x86-64-v2`, restrict AVX and SIMD, enforce `--work-budget` during execution, and cap captured output.
 
 ### wasm-idle
 
-- Isolates C, C++, and Python programs in Web Workers and caches runtime assets across sessions. The React, Vue, and Svelte adapters use `@wasm-idle/core`. The project also provides helpers for Node.js hosts.
+- Isolates C, C++, and Python programs in Web Workers and caches runtime assets across sessions. The React, Vue, and Svelte adapters use `@wasm-idle/core`. The `@wasm-idle/node` package provides helpers for Node.js hosts.
 
 </details>
 
